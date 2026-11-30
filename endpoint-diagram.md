@@ -1,11 +1,12 @@
-Create a Claude Code skill named `endpoint-diagrams` in `~/.claude/skills/endpoint-diagrams/`
-(on Windows, `C:\Users\<you>\.claude\skills\endpoint-diagrams\`). It must work in any project,
-with any language or framework.
+Create a Claude Code skill named `endpoint-diagrams` in this repo, at
+`.claude/skills/endpoint-diagrams/` in the repo root. Don't create it at user level
+(`~/.claude/skills/`). I'll copy the same folder to my other repos, so it must work in any
+project, with any language or framework, without edits.
 
-Before creating anything, check that folder and this project's
-`.claude/skills/endpoint-diagrams/`. If either exists, stop, tell me what's there and ask what to
-do. Don't change or delete an existing skill without my OK. Otherwise, create the files and test
-them as described in section 11.
+Before creating anything, check that folder and `~/.claude/skills/endpoint-diagrams/`. Claude
+Code would use a user-level skill with the same name instead of this one. If either exists, stop,
+tell me what's there and ask what to do. Don't change or delete an existing skill without my OK.
+Otherwise, create the files and test them as described in section 11.
 
 Use the current project only for testing. Don't put its names, paths, endpoints or settings, or
 any personal details, in the skill. Don't commit unless I ask.
@@ -364,11 +365,14 @@ with names from their own project. Cover:
 - Example commands with output file names for each type, example commands for combinations, and
   plain-English requests.
 - How to view the images and link them from a doc.
-- Where to install it: `~/.claude/skills/` for every project on the computer, or
-  `<project>/.claude/skills/` to share it through one project's repository. If a skill with the
-  same name is in both places, Claude Code uses the one in the user folder.
-- There is nothing to edit for each project. To set a rule for one project, such as its save
-  folder, write it in that project's own instructions or README, not in the skill.
+- How to use it in another repo: copy the whole `endpoint-diagrams` folder into that repo's
+  `.claude/skills/` and commit it there, so it moves with the repo.
+- Each repo has its own copy. After changing one, copy the folder to the other repos to keep them
+  the same.
+- Don't also keep a copy in the user folder (`~/.claude/skills/`), because Claude Code would use
+  it instead of the repo's.
+- There is nothing to edit for each repo. To set a rule for one repo, such as its save folder,
+  write it in that repo's own instructions or README, not in the skill.
 - What it needs: Bash (Git Bash on Windows) and Python for the checks, and Chrome, Edge or
   Chromium for the PNGs. Without a browser, it still checks the XML, and the layout must be
   checked by opening the SVG in a browser.
